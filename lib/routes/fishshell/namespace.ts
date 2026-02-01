@@ -3,5 +3,6 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: 'fish shell',
     url: 'fishshell.com',
+    categories: ['programming'],
     lang: 'en',
 };

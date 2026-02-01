@@ -3,5 +3,6 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: 'React',
     url: 'react.dev',
+    categories: ['blog'],
     lang: 'en',
 };

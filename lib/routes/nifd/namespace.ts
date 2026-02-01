@@ -3,5 +3,6 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: '国家金融与发展实验室',
     url: 'www.nifd.cn',
+    categories: ['uncategorized'],
     lang: 'zh-CN',
 };

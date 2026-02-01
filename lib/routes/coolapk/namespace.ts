@@ -3,6 +3,7 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: '酷安',
     url: 'coolapk.com',
+    categories: ['new-media'],
     description: `
 ::: tip
 即日起，多数路由图片防盗链。

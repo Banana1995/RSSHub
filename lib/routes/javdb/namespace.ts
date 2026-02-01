@@ -3,6 +3,7 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: 'JavDB',
     url: 'javdb.com',
+    categories: ['multimedia'],
     description: `::: tip
 JavDB 有多个备用域名，本路由默认使用永久域名 \`https://javdb.com\` ，若该域名无法访问，可以通过在路由最后加上 \`?domain=<域名>\` 指定路由访问的域名。如指定备用域名为 \`https://javdb36.com\`，则在所有 JavDB 路由最后加上 \`?domain=javdb36.com\` 即可，此时路由为 [\`/javdb?domain=javdb36.com\`](https://rsshub.app/javdb?domain=javdb36.com)
 

@@ -3,6 +3,7 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: 'Bugzilla',
     url: 'bugzilla.org',
+    categories: ['programming'],
     description: 'Bugzilla instances hosted by organizations.',
     zh: {
         name: 'Bugzilla',

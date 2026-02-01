@@ -3,5 +3,6 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: 'Furaffinity',
     url: 'furaffinity.net',
+    categories: ['multimedia'],
     lang: 'en',
 };

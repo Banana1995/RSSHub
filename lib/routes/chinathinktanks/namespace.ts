@@ -3,5 +3,6 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: '中国智库网',
     url: 'www.chinathinktanks.org.cn',
+    categories: ['journal'],
     lang: 'zh-CN',
 };

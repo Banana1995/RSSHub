@@ -3,6 +3,7 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: 'DeadbyDaylight',
     url: 'deadbydaylight.com',
+    categories: ['uncategorized'],
     description: `
       DeadbyDaylight Official
     `,

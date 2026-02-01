@@ -3,5 +3,6 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: 'Decrypt',
     url: 'decrypt.co',
+    categories: ['uncategorized'],
     lang: 'en',
 };

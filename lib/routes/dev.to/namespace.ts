@@ -3,6 +3,7 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: 'DEV Community',
     url: 'dev.to',
+    categories: ['blog'],
     description: 'A constructive and inclusive social network for software developers.',
     lang: 'en',
 };

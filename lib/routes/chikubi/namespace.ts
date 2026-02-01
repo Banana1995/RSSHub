@@ -3,6 +3,7 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: '乳首ふぇち',
     url: 'chikubi.jp',
+    categories: ['multimedia'],
     description: `::: tip
 The content of 乳首ふぇち is divided into two parts:
 

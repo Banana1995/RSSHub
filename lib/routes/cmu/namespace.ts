@@ -3,5 +3,6 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: 'Carnegie Mellon University',
     url: 'www.cmu.edu',
+    categories: ['government'],
     lang: 'en',
 };

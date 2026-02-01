@@ -3,5 +3,6 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: 'DeepMind',
     url: 'deepmind.com',
+    categories: ['uncategorized'],
     lang: 'en',
 };

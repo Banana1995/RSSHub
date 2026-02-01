@@ -3,5 +3,6 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: 'Fantia',
     url: 'fantia.jp',
+    categories: ['multimedia'],
     lang: 'ja',
 };

@@ -3,5 +3,6 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: 'アニメ新番組',
     url: 'bangumi.online',
+    categories: ['multimedia'],
     lang: 'ja',
 };
