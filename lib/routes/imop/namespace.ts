@@ -3,6 +3,7 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: 'imop',
     url: 'imop.com',
+    categories: ['uncategorized'],
 
     zh: {
         name: '千橡游戏',

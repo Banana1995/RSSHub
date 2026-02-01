@@ -3,6 +3,7 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: 'Alpine Linux',
     url: 'alpinelinux.org',
+    categories: ['program-update'],
     description: 'Alpine Linux is a security-oriented, lightweight Linux distribution based on musl libc and busybox.',
     zh: {
         name: 'Alpine Linux',

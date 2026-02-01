@@ -3,5 +3,6 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: '火线',
     url: 'zone.huoxian.cn',
+    categories: ['programming'],
     lang: 'zh-CN',
 };

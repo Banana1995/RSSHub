@@ -3,6 +3,7 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: '中国驻外使领馆',
     url: 'ca.china-embassy.org',
+    categories: ['uncategorized'],
     description: `支持国家列表
 
 加拿大 \`CA\`

@@ -3,6 +3,7 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: 'wallhaven',
     url: 'wallhaven.cc',
+    categories: ['multimedia'],
     description: `::: tip
 When parameter **Need Details** is set to \`true\` \`yes\` \`t\` \`y\`, RSS will add the title, uploader, upload time, and category information of each image, which can support the filtering function of RSS reader.
 

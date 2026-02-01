@@ -3,6 +3,7 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: 'JavBus',
     url: 'www.javbus.com',
+    categories: ['multimedia'],
     description: `::: warning
 Requests from non-Asia areas will be redirected to login page.
 :::

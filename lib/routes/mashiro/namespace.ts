@@ -3,6 +3,7 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: `Mashiro's Baumkuchen`,
     url: 'mashiro.best',
+    categories: ['uncategorized'],
     description: `Muen's blog posts`,
 
     zh: {

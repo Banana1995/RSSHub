@@ -3,5 +3,6 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: 'Russian News Agency TASS',
     url: 'tass.com',
+    categories: ['new-media'],
     lang: 'en',
 };

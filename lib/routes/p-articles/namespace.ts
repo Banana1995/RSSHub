@@ -3,6 +3,7 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: '虚词',
     url: 'p-articles.com',
+    categories: ['picture'],
     description: `
 ::: tip
 p-articles provides some official RSS feeds:

@@ -3,6 +3,7 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: 'Nyaa',
     url: 'nyaa.si',
+    categories: ['uncategorized'],
     description: `
 ::: tip
 The 'Nyaa' includes several routes to access different parts of the site:

@@ -3,5 +3,6 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: 'AcFun',
     url: 'www.acfun.cn',
+    categories: ['social-media'],
     lang: 'zh-CN',
 };

@@ -3,6 +3,7 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: 'UPS',
     url: 'ups.com',
+    categories: ['uncategorized'],
     description: 'United Parcel Service (UPS) updates, news, and tracking RSS feeds.',
 
     zh: {

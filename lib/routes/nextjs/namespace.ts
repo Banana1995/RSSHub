@@ -3,5 +3,6 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: 'Next.js',
     url: 'nextjs.org',
+    categories: ['uncategorized'],
     lang: 'en',
 };

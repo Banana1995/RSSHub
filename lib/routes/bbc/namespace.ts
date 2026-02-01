@@ -3,5 +3,6 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: 'BBC',
     url: 'bbc.com',
+    categories: ['traditional-media'],
     lang: 'en',
 };

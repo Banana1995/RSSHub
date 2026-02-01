@@ -3,5 +3,6 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: 'Zuvio',
     url: 'irs.zuvio.com.tw',
+    categories: ['uncategorized'],
     lang: 'zh-TW',
 };

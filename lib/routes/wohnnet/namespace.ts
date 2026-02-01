@@ -3,6 +3,7 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: 'wohnnet.at',
     url: 'wohnnet.at',
+    categories: ['uncategorized'],
     description: 'Austrian search engine for real estate',
     lang: 'de',
 };

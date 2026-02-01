@@ -3,6 +3,7 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: 'World of Warships',
     url: 'worldofwarships.com',
+    categories: ['uncategorized'],
     zh: {
         name: '战舰世界',
     },

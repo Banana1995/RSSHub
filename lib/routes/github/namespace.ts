@@ -3,6 +3,7 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: 'GitHub',
     url: 'github.com',
+    categories: ['programming'],
     description: `::: tip
 GitHub provides some official RSS feeds:
 

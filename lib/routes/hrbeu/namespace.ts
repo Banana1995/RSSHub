@@ -3,5 +3,6 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: '哈尔滨工程大学',
     url: 'yjsy.hrbeu.edu.cn',
+    categories: ['university'],
     lang: 'zh-CN',
 };

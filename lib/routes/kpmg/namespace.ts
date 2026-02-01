@@ -3,7 +3,7 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: 'KPMG',
     url: 'kpmg.com',
-    categories: ['other'],
+    categories: ['finance'],
     zh: {
         name: '毕马威',
     },

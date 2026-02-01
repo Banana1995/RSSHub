@@ -3,6 +3,7 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: 'Tumblr',
     url: 'tumblr.com',
+    categories: ['uncategorized'],
     lang: 'en',
     description: `Register an application on \`https://www.tumblr.com/oauth/apps\`.
 

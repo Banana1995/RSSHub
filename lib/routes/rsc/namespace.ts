@@ -3,5 +3,6 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: 'Royal Society of Chemistry',
     url: 'pubs.rsc.org',
+    categories: ['journal'],
     lang: 'en',
 };

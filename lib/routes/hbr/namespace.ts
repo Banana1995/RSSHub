@@ -3,5 +3,6 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: 'Harvard Business Review',
     url: 'hbr.org',
+    categories: ['university'],
     lang: 'en',
 };

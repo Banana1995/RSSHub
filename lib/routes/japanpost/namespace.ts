@@ -3,6 +3,7 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: 'Japanpost',
     url: 'trackings.post.japanpost.jp',
+    categories: ['journal'],
     zh: {
         name: '日本邮政',
     },

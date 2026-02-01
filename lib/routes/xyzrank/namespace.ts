@@ -3,6 +3,7 @@ import type { Namespace } from '@/types';
 export const namespace: Namespace = {
     name: '中文播客榜',
     url: 'xyzrank.com',
+    categories: ['uncategorized'],
     description: `::: tip
 可以通过指定 \`limit\` 参数确定榜单排名下限，默认为 250。
 
