@@ -58,6 +58,7 @@ async function handler(ctx) {
                         description: item.text ? item.text + retweetedStatus : description,
                         pubDate: parseDate(item.created_at),
                         link: rootUrl + item.target,
+                        author: item.user.screen_name,
                     });
                     return result;
                 })
@@ -70,7 +71,6 @@ async function handler(ctx) {
             await fetchItems();
         }
     }
-
     await fetchItems();
 
     return {
@@ -79,6 +79,7 @@ async function handler(ctx) {
         item: out,
     };
 }
+// https://xueqiu.com/statuses/v3/comments.json?id=373795157&type=4&size=20&max_id=-1&md5__1038=222029ad07-6%2FxPxPrgyg%3DPTrgbPW%2FGfPc%2FTWGI2gNui4QIIl6gLe7r_eJAw7_P%3D%2FvxjyKe_jdbPiSJ_gWqNgtK_J6ggEghPruXgOoIigpTP_4gs%2FGqgG%2FGiWgtLPgZiHZgmg2Bgfg%3DK_UgV2_hgwvKTFiBg5PTQoPGHwXggkPGEwr%2FGvqsckPvWkkavg8%3DvOs%2FK%2F6oX%2FAgW2tg
 async function fetchNextID(max_id: number, cookie: string, usergroup_id = -1) {
     let url = `https://xueqiu.com/v4/statuses/system/home_timeline.json?source=user&usergroup_id=${usergroup_id}`;
     if (max_id > 0) {
